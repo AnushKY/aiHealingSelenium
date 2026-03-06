@@ -1,0 +1,6 @@
+{
+  "login button" : {
+    "xpath" : "//button[@type='submit']",
+    "confidence" : 70
+  }
+}
